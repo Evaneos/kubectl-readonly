@@ -26,7 +26,7 @@ jobs:
           check-latest: true
 
       - name: Install govulncheck
-        run: go install golang.org/x/vuln/cmd/govulncheck@v1.9.0
+        run: go install golang.org/x/vuln/cmd/govulncheck@v1.11.0
 
       # vuln.go.dev answers 5xx from time to time: retry, except on findings (exit 3).
       - name: Scan source
@@ -44,7 +44,7 @@ jobs:
           cache: false
 
       - name: Install govulncheck
-        run: go install golang.org/x/vuln/cmd/govulncheck@v1.9.0
+        run: go install golang.org/x/vuln/cmd/govulncheck@v1.11.0
 
       - name: Download latest release binaries
         id: release
